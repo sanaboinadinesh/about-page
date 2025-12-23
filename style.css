@@ -1,0 +1,224 @@
+.underline{
+    text-decoration: underline;
+}
+.img{
+    width: 480px;
+    height: 300px;
+    border-radius: 20px;
+    box-shadow: 5px 10px 5px salmon;
+}
+.flex{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 80px;
+}
+.left{
+    margin-top: 40px;
+}
+.bi-emoji-smile{
+    color: palevioletred;
+    font-size: xx-large;
+}
+.bi-card-heading{
+    color: palevioletred;
+    font-size: xx-large;
+}
+.bi-headset{
+    color: palevioletred;
+    font-size: xx-large;
+}
+.bi-person-plus-fill{
+     color: palevioletred;
+    font-size: xx-large;
+}
+.cards{
+    padding: 30px;
+    display: flex;
+    border: 1px solid whitesmoke;
+    justify-content: space-evenly;
+    margin-top: 80px;
+}
+.card-1{
+    bordfer: 2px solid green;
+    border-radius: 10px;
+    padding: 10px 20px;
+    text-align: center;
+}
+.back{
+    transition: all;
+}
+.back:hover{
+    transform: translatey(10px);
+}
+.fashion{
+    font-size: xx-large;
+    font-weight: bolder;
+}
+.bi-facebook{
+    color: blue;
+    font-size: xx-large;
+    border: 1px solid green;
+    padding:10px 15px;
+    border-radius: 10px;
+    background-color: aliceblue;
+    transition: all;
+}
+.bi-facebook :hover{
+    background-color: green;
+}
+.bi-instagram{
+    color: palevioletred;
+    font-size: xx-large;
+    border: 1px solid green;
+    padding:10px 15px;
+    border-radius: 10px;
+    background-color: aliceblue;
+} 
+.bi-twitter{
+    color: green;
+     font-size: xx-large;
+    border: 1px solid green;
+    padding:10px 15px;
+    border-radius: 10px;
+    background-color: aliceblue;
+}
+.bi-snapchat{
+    color: yellow;
+     font-size: xx-large;
+    border: 1px solid green;
+    padding:10px 15px;
+    border-radius: 10px;
+    background-color: aliceblue;
+}
+.bi-pinterest{
+     font-size: xx-large;
+    border: 1px solid green;
+    padding:10px 15px;
+    color: red;
+    border-radius: 10px;
+    background-color: aliceblue;
+}
+.bi-youtube{
+     font-size: xx-large;
+    border: 1px solid green;
+    padding:10px 15px;
+    color: red;
+    border-radius: 10px;
+    background-color: alicebluec;
+    background-color: aliceblue;
+}
+.footer{
+    display: flex;
+    background-color:aqua;
+    padding: 50px 1px;
+}
+.footers{
+    display: flex;
+}
+.left-footer-2{
+    margin-left: 140px;
+}
+.left-footer-1{
+    margin-left: 60px;
+}
+.right-footer{
+    transition: all;
+    margin-left: 180px;
+}
+.button-1{
+    background-color: aquamarine;
+    border-radius: 10px;
+    padding: 5px 10px;
+}
+.button-1:hover{
+    background-color: brown;
+}
+.button-2:hover{
+    background-color: brown;
+}
+.bi-apple{
+    font-size: 25px;
+}
+.bi-google-play{
+font-size: 25px;
+}
+.button-2{
+    background-color:  aquamarine;
+    border-radius: 10px;
+    padding: 5px 10px;
+    margin-left: 10px;
+}
+.bi-geo-alt{
+    font-size: 21px;
+    margin-right: 10px;
+}
+.bi-telephone{
+    font-size: 21px;
+    margin-right: 10px;
+}
+.bi-envelope{
+    font-size: 21px;
+    margin-right: 10px;
+}
+.bi-clock-fill{
+    font-size: 21px;
+    margin-right: 10px;
+}
+.a{
+    margin-left: 100px;
+}
+.copy{
+    margin-top: 40px;
+    margin-left: 500px;
+}
+.margin{
+    color: aliceblue;
+    background-color: green;
+    align-items: center;
+    padding: 1px;
+}
+.bi{
+    transition: all;
+}
+.bi:hover{
+    transform:  translateY(10px);
+}
+.para{
+    transition: all;
+}
+.para:hover{
+    transform: translateY(10px);
+}
+.card-1{
+    transition: all;
+}
+.card-1:hover{
+    border-radius: 10px;
+    background-color: green;
+    transform: translateY(10px);
+}
+.about{
+    background: #3F5EFB;
+background: radial-gradient(circle,rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+}
+.u{
+ color: brown;
+}
+.b{
+    transition: all;
+}
+.b:hover{
+    transform: translateX(10px);
+    text-underline-position: below;
+}
+.c{
+    transition: all;
+}
+.c:hover{
+    transform: translateY(10px);
+    background-color: green;
+}
+.hr{
+     background: #3F5EFB;
+background: radial-gradient(circle,rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%); 
+}
